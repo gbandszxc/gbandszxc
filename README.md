@@ -37,7 +37,11 @@
 
 <!-- log:start -->
 
-[TagTune](https://github.com/gbandszxc/tag-tune/releases) · [Fl-PokeDex](https://github.com/gbandszxc/fl-pokedex/releases) · [Yuuka](https://github.com/gbandszxc/yuuka/releases)
+<ul>
+<li>2026-12-28 · <a href="https://github.com/gbandszxc/yuuka/releases/tag/0.2.10">Yuuka <code>0.2.10</code></a></li>
+<li>2026-12-28 · <a href="https://github.com/gbandszxc/fl-pokedex/releases/tag/v1.1.11">Fl-PokeDex <code>v1.1.11</code></a></li>
+<li>2026-12-27 · <a href="https://github.com/gbandszxc/bili-hardcore-gui/releases/tag/v1.0.2">bili-hardcore-gui <code>v1.0.2</code></a></li>
+</ul>
 
 <!-- log:end -->
 
