@@ -4,6 +4,9 @@
 </picture>
 
 <!-- portal:start -->
+
+<p align="center"><a href="https://gbandszxc.github.io/gbandszxc/">♫　Rooftop · 00:48　 /　进入音乐版主页 ↗</a></p>
+
 <!-- portal:end -->
 
 <img width="100%" src="./assets/rooftop/shelf.svg" alt="宝可梦、光之美少女、百合、碧蓝档案、折腾设备、Linux">
