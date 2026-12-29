@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 72" width="300" height="72" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<style>.ink{fill:#122b51}.hint{fill:#426183}.accent{fill:#175986}@media(prefers-color-scheme:dark){.ink{fill:#f0f6ff}.hint{fill:#adc0dd}.accent{fill:#99d9ff}}</style>
+<text class="ink" font-size="17" font-weight="bold" x="1" y="25">Fl-PokeDex</text>
+<text class="hint" font-size="14" x="1" y="51">随身携带的离线宝可梦图鉴</text>
+<path d="M276 29l12 -12m-12 0h12v12" stroke="#71b6e5" stroke-width="2" fill="none"/>
+<path d="M1 70H297" stroke="#7492bb" opacity=".35"/>
+</svg>

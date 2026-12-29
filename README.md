@@ -9,21 +9,25 @@
 
 <!-- portal:end -->
 
-<img width="100%" src="./assets/rooftop/shelf.svg" alt="宝可梦、光之美少女、百合、碧蓝档案、折腾设备、Linux">
+### 收藏架
 
-<img width="100%" src="./assets/rooftop/map.svg" alt="项目方向 · 桌面端、移动端、TV、网页脚本、后端">
+<picture><source media="(max-width: 760px)" srcset="./assets/rooftop/shelf-small.svg"><img width="100%" src="./assets/rooftop/shelf.svg" alt="宝可梦、光之美少女、百合、碧蓝档案、折腾设备、Linux"></picture>
+
+### 项目分布
+
+<picture><source media="(max-width: 760px)" srcset="./assets/rooftop/map-small.svg"><img width="100%" src="./assets/rooftop/map.svg" alt="项目方向 · 桌面端、移动端、TV、网页脚本、后端"></picture>
 
 <!-- totals:start -->
-<p align="center"><b>13</b>　公开项目　　 ·　　 <b>24</b>　收到的 Stars　　 ·　　 <b>5</b>　获星项目</p>
+<p align="center"><b>13</b> 公开项目 · <b>24</b> 收到的 Stars · <b>5</b> 获星项目</p>
 <!-- totals:end -->
 
-<img width="100%" src="./assets/rooftop/works.svg" alt="精选项目">
+### 精选作品
 
 <img align="right" width="12%" src="./assets/note.webp" alt="诺亚">
 
-<a href="https://github.com/gbandszxc/weibo-image-downloader"><img width="82%" src="./assets/rooftop/web.svg" alt="weibo-image-downloader · 微博 / X 原图与动图下载"></a><br>
-<a href="https://github.com/gbandszxc/yuuka"><img width="82%" src="./assets/rooftop/mobile.svg" alt="Yuuka · 用脚本改造常逛的网站"></a><br>
-<a href="https://github.com/gbandszxc/lunaria-files"><img width="82%" src="./assets/rooftop/tv.svg" alt="Lunaria Files · 用遥控器浏览本地与 NAS 文件"></a><br>
-<a href="https://github.com/gbandszxc/fl-pokedex"><img width="82%" src="./assets/rooftop/dex.svg" alt="Fl-PokeDex · 随身携带的离线宝可梦图鉴"></a><br>
+<a href="https://github.com/gbandszxc/weibo-image-downloader"><picture><source media="(max-width: 760px)" srcset="./assets/rooftop/web-small.svg"><img width="82%" src="./assets/rooftop/web.svg" alt="weibo-image-downloader · 微博 / X 原图与动图下载"></picture></a><br>
+<a href="https://github.com/gbandszxc/yuuka"><picture><source media="(max-width: 760px)" srcset="./assets/rooftop/mobile-small.svg"><img width="82%" src="./assets/rooftop/mobile.svg" alt="Yuuka · 用脚本改造常逛的网站"></picture></a><br>
+<a href="https://github.com/gbandszxc/lunaria-files"><picture><source media="(max-width: 760px)" srcset="./assets/rooftop/tv-small.svg"><img width="82%" src="./assets/rooftop/tv.svg" alt="Lunaria Files · 用遥控器浏览本地与 NAS 文件"></picture></a><br>
+<a href="https://github.com/gbandszxc/fl-pokedex"><picture><source media="(max-width: 760px)" srcset="./assets/rooftop/dex-small.svg"><img width="82%" src="./assets/rooftop/dex.svg" alt="Fl-PokeDex · 随身携带的离线宝可梦图鉴"></picture></a><br>
 
 <br clear="right">

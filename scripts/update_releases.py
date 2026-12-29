@@ -34,9 +34,9 @@ def update():
     source = README.read_text(encoding='utf8')
     if source.count(start)!=1 or source.count(end)!=1 or source.index(start)>source.index(end):
         raise RuntimeError('Invalid profile markers')
-    totals = (f'<p align="center"><b>{len(stars)}</b>　公开项目　　 ·　　 '
-              f'<b>{sum(stars)}</b>　收到的 Stars　　 ·　　 '
-              f'<b>{sum(x>0 for x in stars)}</b>　获星项目</p>')
+    totals = (f'<p align="center"><b>{len(stars)}</b> 公开项目 · '
+              f'<b>{sum(stars)}</b> 收到的 Stars · '
+              f'<b>{sum(x>0 for x in stars)}</b> 获星项目</p>')
     new = source.split(start)[0]+start+'\n'+totals+'\n'+end+source.split(end)[1]
     new = link_site(new)
     if new != source:

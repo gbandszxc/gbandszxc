@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 172" width="364" height="172" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<style>.ink{fill:#122b51}.hint{fill:#426183}.accent{fill:#175986}@media(prefers-color-scheme:dark){.ink{fill:#f0f6ff}.hint{fill:#adc0dd}.accent{fill:#99d9ff}}</style>
+<style>
+@keyframes swap{0%,30.333333333333336%{opacity:1}33.333333333333336%,97%{opacity:0}100%{opacity:1}}
+.slide{opacity:0;animation:swap 19.5s infinite}
+.start{opacity:1}
+@media(prefers-reduced-motion:reduce){.slide{animation:none}}
+</style><g class="slide start" style="animation-delay:-19.5s" transform="translate(0 0)">
+<rect width="176" height="172" rx="14" fill="#493335"/>
+<g fill="#ffda87">
+<circle cx="34" cy="35" r="1.4"/><circle cx="64" cy="72" r="1.3"/>
+<text x="15" y="126" font-weight="bold" fill="white" font-size="21">宝可梦</text>
+<text x="15" y="151" font-size="14">Pokémon</text></g>
+<g transform="translate(110 55) scale(.91)" color="#ffda87" stroke="#ffda87" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M-42 28Q-27 3 -11 -8T15 -31L42 19 6 30Z"/><path d="M-18 8L-4 -3 6 6 16 -1 32 13M-37 -11h18m-9 -9v18"/><circle cx="28" cy="-27" r="6"/></g></g><g class="slide start" style="animation-delay:-19.5s" transform="translate(188 0)">
+<rect width="176" height="172" rx="14" fill="#512844"/>
+<g fill="#ffb7d9">
+<circle cx="34" cy="35" r="1.4"/><circle cx="64" cy="72" r="1.3"/>
+<text x="15" y="126" font-weight="bold" fill="white" font-size="21">光之美少女</text>
+<text x="15" y="151" font-size="14">Pretty Cure</text></g>
+<g transform="translate(110 55) scale(.91)" color="#ffb7d9" stroke="#ffb7d9" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M0 32C-68 -11 -21 -44 0 -18C21 -44 68 -11 0 32Z"/><path d="M0 -10L5 1 17 5 5 9 0 20 -5 9 -17 5 -5 1ZM-29 -29l-6 -13 19 7 16 -12 16 12 19 -7 -6 13"/></g></g><g class="slide " style="animation-delay:-13.0s" transform="translate(0 0)">
+<rect width="176" height="172" rx="14" fill="#382e54"/>
+<g fill="#e6c5ff">
+<circle cx="34" cy="35" r="1.4"/><circle cx="64" cy="72" r="1.3"/>
+<text x="15" y="126" font-weight="bold" fill="white" font-size="21">百合</text>
+<text x="15" y="151" font-size="14">百合の花</text></g>
+<g transform="translate(110 55) scale(.91)" color="#e6c5ff" stroke="#e6c5ff" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(-20)"><path d="M0 12Q-48 4 -41 -26Q-12 -26 0 12Q12 -26 41 -26Q48 4 0 12Q-24 -12 0 -42Q24 -12 0 12L0 40Q8 17 32 20Q23 38 0 40"/><path d="M0 11L-17 -12M0 11L17 -12M0 11V-22"/></g></g></g><g class="slide " style="animation-delay:-13.0s" transform="translate(188 0)">
+<rect width="176" height="172" rx="14" fill="#113968"/>
+<g fill="#8adeff">
+<circle cx="34" cy="35" r="1.4"/><circle cx="64" cy="72" r="1.3"/>
+<text x="15" y="126" font-weight="bold" fill="white" font-size="21">碧蓝档案</text>
+<text x="15" y="151" font-size="14">Blue Archive</text></g>
+<g transform="translate(110 55) scale(.91)" color="#8adeff" stroke="#8adeff" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(-15)"><ellipse rx="47" ry="15"/><ellipse rx="37" ry="10"/><path d="M-21 31L5 -40L29 31Z"/></g></g></g><g class="slide " style="animation-delay:-6.5s" transform="translate(0 0)">
+<rect width="176" height="172" rx="14" fill="#183f48"/>
+<g fill="#9af1db">
+<circle cx="34" cy="35" r="1.4"/><circle cx="64" cy="72" r="1.3"/>
+<text x="15" y="126" font-weight="bold" fill="white" font-size="21">折腾设备</text>
+<text x="15" y="151" font-size="14">Phone &amp; PC</text></g>
+<g transform="translate(110 55) scale(.91)" color="#9af1db" stroke="#9af1db" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="-42" y="-30" width="67" height="48" rx="5"/><path d="M-9 18V32M-25 32H5M-40 6H10"/><rect x="12" y="-11" width="29" height="49" rx="5" fill="#183f48"/><path d="M23 31h7M-26 -18l-7 6 7 6M-12 -18l7 6 -7 6"/></g></g><g class="slide " style="animation-delay:-6.5s" transform="translate(188 0)">
+<rect width="176" height="172" rx="14" fill="#203759"/>
+<g fill="#a9ccff">
+<circle cx="34" cy="35" r="1.4"/><circle cx="64" cy="72" r="1.3"/>
+<text x="15" y="126" font-weight="bold" fill="white" font-size="21">Linux</text>
+<text x="15" y="151" font-size="14">KDE · Wayland</text></g>
+<g transform="translate(110 55) scale(.91)" color="#a9ccff" stroke="#a9ccff" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="-43" y="-33" width="86" height="66" rx="7"/><path d="M-43 -16H43M-34 -25h1m8 0h1m8 0h1M-25 -3l13 12 -13 12M-3 21h19"/></g></g>
+</svg>

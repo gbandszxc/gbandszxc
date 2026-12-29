@@ -6,12 +6,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 site = (ROOT/'docs/index.html').read_text(encoding='utf8')
-shelf = ast.literal_eval(site.split(',data=',1)[1].split('\nlet index=',1)[0])
+shelf = ast.literal_eval(site.split(',data=',1)[1].split('\nconst icon=',1)[0])
 groups = ast.literal_eval(site.split('const groups=',1)[1].split('\n',1)[0])
 works = re.findall(r'<a href="(https://github.com/gbandszxc/[^"]+)"><em>(.*?)</em><b>(.*?)</b><span>(.*?)</span>',site)
 assert len(shelf)==6 and len(works)==4
 dest=ROOT/'assets/rooftop'
-dest.mkdir(exist_ok=True)
+dest.mkdir(parents=True,exist_ok=True)
 
 def svg(name,w,h,body):
     (dest/(name+'.svg')).write_text(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" font-family="Arial, Noto Sans CJK SC, sans-serif">
@@ -20,60 +20,78 @@ def svg(name,w,h,body):
 </svg>
 ''',encoding='utf8')
 
-def heading(title,subtitle):
-    return f'<path d="M8 27h23" stroke="#67b7ef" stroke-width="3"/><text class="accent" x="45" y="33" font-size="17" font-weight="bold" letter-spacing="2">{title}</text><text x="830" y="33" text-anchor="end" class="hint" font-size="15" letter-spacing="2">{subtitle}</text>'
+def picture(name,alt,width='100%'):
+    prefix='./assets/rooftop/'+name
+    return (f'<picture><source media="(max-width: 760px)" srcset="{prefix}-small.svg">'
+            f'<img width="{width}" src="{prefix}.svg" alt="{alt}"></picture>')
 
-art=heading('01　ON MY SHELF','お気に入り')+'''
-<style>
-@keyframes swap{0%,46%{opacity:1}50%,96%{opacity:0}100%{opacity:1}}
-.first{animation:swap 13s infinite}.second{opacity:0;animation:swap 13s -6.5s infinite}
-@media(prefers-reduced-motion:reduce){.first,.second{animation:none}}
+for small in (False,True):
+    suffix='-small' if small else ''
+    per=2 if small else 3
+    pages=len(shelf)//per
+    end=100/pages
+    duration=6.5*pages
+    art=f'''<style>
+@keyframes swap{{0%,{end-3}%{{opacity:1}}{end}%,97%{{opacity:0}}100%{{opacity:1}}}}
+.slide{{opacity:0;animation:swap {duration}s infinite}}
+.start{{opacity:1}}
+@media(prefers-reduced-motion:reduce){{.slide{{animation:none}}}}
 </style>'''
-for i,(tag,title,sub,bg,accent,paths) in enumerate(shelf):
-    x=4+279*(i%3)
-    side='first' if i<3 else 'second'
-    art+=f'''<g class="{side}" transform="translate({x} 56)">
-<rect width="273" height="176" rx="14" fill="{bg}"/>
-<g fill="{accent}"><text x="16" y="28" font-size="12" letter-spacing="1.4">{tag}</text>
-<circle cx="34" cy="84" r="1.4"/><circle cx="87" cy="52" r="1.3"/><circle cx="240" cy="143" r="1.4"/>
-<text x="16" y="138" font-weight="bold" fill="white" font-size="23">{title}</text>
-<text x="16" y="161" font-size="14" letter-spacing="1">{html.escape(sub)}</text></g>
-<g transform="translate(196 67)" color="{accent}" stroke="{accent}" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round">{paths}</g></g>'''
-svg('shelf',840,238,art)
-art=heading('02　PROJECT MAP','開発の記録')
-n=sum(len(items) for _,_,items in groups)
-x=8
-for i,(label,color,items) in enumerate(groups):
-    w=824*len(items)/n
-    art+=f'<rect x="{x:.2f}" y="57" height="14" width="{w-3:.2f}" fill="{color}" rx="3"/><circle cx="{19+i*165}" cy="101" r="5" fill="{color}"/><text x="{33+i*165}" y="107" font-size="17" class="ink">{label}　{len(items)}</text>'
-    x+=w
-svg('map',840,125,art)
-svg('works',840,52,heading('03　SELECTED WORKS','作品リスト'))
+    step=188 if small else 283
+    width=step*per-12
+    for i,(_,title,sub,bg,accent,paths) in enumerate(shelf):
+        page=i//per
+        x=step*(i%per)
+        art+=f'''<g class="slide {'start' if not page else ''}" style="animation-delay:{6.5*page-duration}s" transform="translate({x} 0)">
+<rect width="{step-12}" height="172" rx="14" fill="{bg}"/>
+<g fill="{accent}">
+<circle cx="34" cy="35" r="1.4"/><circle cx="64" cy="72" r="1.3"/>
+<text x="15" y="126" font-weight="bold" fill="white" font-size="21">{title}</text>
+<text x="15" y="151" font-size="14">{html.escape(sub)}</text></g>
+<g transform="translate({step-78} 55) scale(.91)" color="{accent}" stroke="{accent}" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round">{paths}</g></g>'''
+    svg('shelf'+suffix,width,172,art)
+    n=sum(len(items) for _,_,items in groups)
+    x=0
+    art=''
+    for i,(label,color,items) in enumerate(groups):
+        w=width*len(items)/n
+        col=i%3 if small else i
+        y=44+(i//3*30 if small else 0)
+        left=col*(width//(3 if small else 5))
+        art+=f'<rect x="{x:.2f}" y="4" height="12" width="{w-3:.2f}" fill="{color}" rx="3"/><circle cx="{left+6}" cy="{y-5}" r="5" fill="{color}"/><text x="{left+18}" y="{y}" font-size="{15 if small else 17}" class="ink">{label} {len(items)}</text>'
+        x+=w
+    svg('map'+suffix,width,85 if small else 57,art)
+
 links=[]
 for url,tag,title,sub in works:
-    path='assets/rooftop/'+tag.lower()+'.svg'
-    svg(tag.lower(),704,53,f'''<text x="6" y="33" font-size="14" font-weight="bold" class="accent">{tag}</text>
-<text x="88" y="33" font-weight="bold" font-size="17" class="ink">{title}</text>
-<text x="335" y="33" font-size="16" class="hint">{sub}</text>
+    svg(tag.lower(),704,56,f'''<text x="5" y="34" font-size="14" class="accent">{tag if tag in ("TV","DEX") else tag.title()}</text>
+<text x="90" y="34" font-weight="bold" font-size="17" class="ink">{title}</text>
+<text x="340" y="34" font-size="16" class="hint">{sub}</text>
 <path d="M674 32l12 -12m-12 0h12v12" stroke="#71b6e5" stroke-width="2" fill="none"/>
-<path d="M5 52H698" stroke="#7492bb" opacity=".35"/>''')
-    links.append(f'<a href="{url}"><img width="82%" src="./{path}" alt="{title} · {sub}"></a><br>')
+<path d="M5 55H698" stroke="#7492bb" opacity=".35"/>''')
+    svg(tag.lower()+'-small',300,72,f'''<text class="ink" font-size="17" font-weight="bold" x="1" y="25">{title}</text>
+<text class="hint" font-size="14" x="1" y="51">{sub}</text>
+<path d="M276 29l12 -12m-12 0h12v12" stroke="#71b6e5" stroke-width="2" fill="none"/>
+<path d="M1 70H297" stroke="#7492bb" opacity=".35"/>''')
+    links.append(f'<a href="{url}">'+picture(tag.lower(),title+' · '+sub,'82%')+'</a><br>')
+
 readme=ROOT/'README.md'
 old=readme.read_text(encoding='utf8')
-before=old.split('</picture>')[0]+'</picture>'
-stats=old.split('<!-- totals:start -->')[1].split('<!-- totals:end -->')[0] if '<!-- totals:start -->' in old else '\n<p align="center"><b>13</b>　公开项目　　 ·　　 <b>24</b>　收到的 Stars　　 ·　　 <b>5</b>　获星项目</p>\n'
-portal=old.split('<!-- portal:start -->')[1].split('<!-- portal:end -->')[0] if '<!-- portal:start -->' in old else '\n'
-readme.write_text(f'''{before}
+before=old.split('<!-- portal:end -->')[0]
+stats=old.split('<!-- totals:start -->')[1].split('<!-- totals:end -->')[0].replace('　　 ·　　 ',' · ').replace('</b>　','</b> ')
+readme.write_text(f'''{before}<!-- portal:end -->
 
-<!-- portal:start -->{portal}<!-- portal:end -->
+### 收藏架
 
-<img width="100%" src="./assets/rooftop/shelf.svg" alt="宝可梦、光之美少女、百合、碧蓝档案、折腾设备、Linux">
+{picture('shelf','宝可梦、光之美少女、百合、碧蓝档案、折腾设备、Linux')}
 
-<img width="100%" src="./assets/rooftop/map.svg" alt="项目方向 · 桌面端、移动端、TV、网页脚本、后端">
+### 项目分布
+
+{picture('map','项目方向 · 桌面端、移动端、TV、网页脚本、后端')}
 
 <!-- totals:start -->{stats}<!-- totals:end -->
 
-<img width="100%" src="./assets/rooftop/works.svg" alt="精选项目">
+### 精选作品
 
 <img align="right" width="12%" src="./assets/note.webp" alt="诺亚">
 
