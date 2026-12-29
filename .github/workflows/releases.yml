@@ -1,0 +1,34 @@
+name: 更新开发日志
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0 * * *' # 北京时间每天 08:17
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-releases
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: 获取公开项目的正式发布
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_releases.py
+      - name: 提交有变化的开发日志
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "开发日志无变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs(profile): 同步最近三条正式发布"
+          git push
