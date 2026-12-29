@@ -3,29 +3,24 @@
   <img width="100%" src="./assets/day.webp" alt="gbandszxc · I couldn't find the right tool, so I built one. Again.">
 </picture>
 
-<img src="./assets/archive/projects.svg" width="100%" alt="01　作品档案 / Projects">
+<!-- portal:start -->
+<!-- portal:end -->
 
-<p align="center">
-  <a href="https://github.com/gbandszxc/yuuka"><img width="412" src="./assets/archive/yuuka.svg" alt="Yuuka · Android · 自定义浏览器主页，用脚本改造常逛的网站"></a>
-  <a href="https://github.com/gbandszxc/tag-tune"><img width="412" src="./assets/archive/tag-tune.svg" alt="TagTune · Desktop · 批量整理音乐标签、专辑封面和歌词"></a>
-  <a href="https://github.com/gbandszxc/tsm-player"><img width="412" src="./assets/archive/tsm-player.svg" alt="TSM Player · Android TV · 从 NAS 播放音乐，跟着电视看同步歌词"></a>
-  <a href="https://github.com/gbandszxc/lunaria-files"><img width="412" src="./assets/archive/lunaria-files.svg" alt="Lunaria Files · Android TV · 用遥控器浏览本地文件和 SMB 共享目录"></a>
-  <a href="https://github.com/gbandszxc/fl-pokedex"><img width="412" src="./assets/archive/fl-pokedex.svg" alt="Fl-PokeDex · Flutter · 离线查询宝可梦、招式和进化条件"></a>
-  <a href="https://github.com/gbandszxc/bili-hardcore-gui"><img width="412" src="./assets/archive/bili-hardcore-gui.svg" alt="硬核试炼 · Desktop · CLI · B 站硬核会员答题工具，支持桌面和命令行"></a>
-</p>
+<img width="100%" src="./assets/rooftop/shelf.svg" alt="宝可梦、光之美少女、百合、碧蓝档案、折腾设备、Linux">
 
-<img src="./assets/archive/releases.svg" width="100%" alt="02　发布记录 / Releases">
+<img width="100%" src="./assets/rooftop/map.svg" alt="项目方向 · 桌面端、移动端、TV、网页脚本、后端">
 
-<img align="right" width="88" src="./assets/note.webp" alt="诺亚正在记录版本">
+<!-- totals:start -->
+<p align="center"><b>13</b>　公开项目　　 ·　　 <b>24</b>　收到的 Stars　　 ·　　 <b>5</b>　获星项目</p>
+<!-- totals:end -->
 
-<!-- log:start -->
+<img width="100%" src="./assets/rooftop/works.svg" alt="精选项目">
 
-<p>
-<code>2026-12-28</code>　<a href="https://github.com/gbandszxc/yuuka/releases/tag/0.2.10">Yuuka <code>0.2.10</code></a><br>
-<code>2026-12-28</code>　<a href="https://github.com/gbandszxc/fl-pokedex/releases/tag/v1.1.11">Fl-PokeDex <code>v1.1.11</code></a><br>
-<code>2026-12-27</code>　<a href="https://github.com/gbandszxc/bili-hardcore-gui/releases/tag/v1.0.2">硬核试炼 <code>v1.0.2</code></a><br>
-</p>
+<img align="right" width="12%" src="./assets/note.webp" alt="诺亚">
 
-<!-- log:end -->
+<a href="https://github.com/gbandszxc/weibo-image-downloader"><img width="82%" src="./assets/rooftop/web.svg" alt="weibo-image-downloader · 微博 / X 原图与动图下载"></a><br>
+<a href="https://github.com/gbandszxc/yuuka"><img width="82%" src="./assets/rooftop/mobile.svg" alt="Yuuka · 用脚本改造常逛的网站"></a><br>
+<a href="https://github.com/gbandszxc/lunaria-files"><img width="82%" src="./assets/rooftop/tv.svg" alt="Lunaria Files · 用遥控器浏览本地与 NAS 文件"></a><br>
+<a href="https://github.com/gbandszxc/fl-pokedex"><img width="82%" src="./assets/rooftop/dex.svg" alt="Fl-PokeDex · 随身携带的离线宝可梦图鉴"></a><br>
 
 <br clear="right">

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 53" width="704" height="53" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<style>.ink{fill:#122b51}.hint{fill:#426183}.accent{fill:#175986}@media(prefers-color-scheme:dark){.ink{fill:#f0f6ff}.hint{fill:#adc0dd}.accent{fill:#99d9ff}}</style>
+<text x="6" y="33" font-size="14" font-weight="bold" class="accent">MOBILE</text>
+<text x="88" y="33" font-weight="bold" font-size="17" class="ink">Yuuka</text>
+<text x="335" y="33" font-size="16" class="hint">用脚本改造常逛的网站</text>
+<path d="M674 32l12 -12m-12 0h12v12" stroke="#71b6e5" stroke-width="2" fill="none"/>
+<path d="M5 52H698" stroke="#7492bb" opacity=".35"/>
+</svg>
