@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 OWNER = "gbandszxc"
 README = Path(__file__).resolve().parents[1] / "README.md"
 NAMES = {
+    "bili-hardcore-gui": "硬核试炼",
     "yuuka": "Yuuka",
     "tag-tune": "TagTune",
     "tsm-player": "TSM Player",
@@ -51,12 +52,12 @@ def render_log(releases):
         date = instant.astimezone(ZoneInfo("Asia/Shanghai")).date()
         title = html.escape(NAMES.get(name, name))
         items.append(
-            f'<li>{date} · <a href="{html.escape(url)}">{title} '
-            f'<code>{html.escape(tag)}</code></a></li>'
+            f'<code>{date}</code>　<a href="{html.escape(url)}">{title} '
+            f'<code>{html.escape(tag)}</code></a><br>'
         )
     if not items:
         raise RuntimeError("没有可展示的正式发布，保留原有日志")
-    return "<ul>\n" + "\n".join(items) + "\n</ul>"
+    return "<p>\n" + "\n".join(items) + "\n</p>"
 
 
 def update():

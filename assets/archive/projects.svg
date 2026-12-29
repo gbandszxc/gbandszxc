@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="824" height="68" viewBox="0 0 824 68">
+<style>.label{fill:#164b87}@media(prefers-color-scheme:dark){.label{fill:#c1e3ff}}</style>
+<g font-family="Arial, 'Noto Sans CJK SC', sans-serif" class="label">
+<text x="8" y="45" font-size="21" font-weight="bold">01　作品档案</text>
+<text x="166" y="44" font-size="15" letter-spacing="3">PROJECTS</text>
+</g>
+<path d="M298 39H810" stroke="#659edb" stroke-opacity=".55"/>
+<path fill="#70b8ff" d="M784 28l2.4 8.6L795 39l-8.6 2.4L784 50l-2.4 -8.6L773 39l8.6 -2.4Z"/>
+</svg>

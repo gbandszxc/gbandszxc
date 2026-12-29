@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="116" viewBox="0 0 412 116">
+<title>Yuuka · Android</title>
+<defs>
+  <linearGradient id="sky" x2="1" y2="0.4"><stop stop-color="#09183c"/><stop offset="1" stop-color="#162957"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#81ceff" stop-opacity=".24"/><stop offset="1" stop-color="#81ceff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="4" y="4" width="404" height="108" rx="13" fill="url(#sky)" stroke="#81ceff" stroke-opacity=".36"/>
+<circle cx="53" cy="58" r="52" fill="url(#light)"/>
+<g fill="none" stroke="#81ceff">
+  <ellipse cx="53" cy="58" rx="46" ry="23" transform="rotate(-37 53 58)" opacity=".32"/>
+  <circle cx="53" cy="58" r="35" stroke-dasharray="2 5" opacity=".55"/>
+  <g transform="translate(53 58)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><circle r="23"/><path d="M-12 12 -6 -6 12 -12 6 6Z"/><circle r="2"/></g>
+  <path d="M373 38l12 -12m-11 0h11v11" stroke-width="1.8"/>
+  <path d="M305 111Q365 105 407 57M341 111Q383 100 407 77" opacity=".16"/>
+</g>
+<path fill="#81ceff" d="M81 20l1.6 5.4L88 27l-5.4 1.6L81 34l-1.6 -5.4L74 27l5.4 -1.6Z"/>
+<g font-family="Arial, 'Noto Sans CJK SC', sans-serif">
+  <text x="107" y="34" font-size="11" letter-spacing="1.65" font-weight="bold" fill="#81ceff">ANDROID</text>
+  <text x="106" y="63" font-size="23" font-weight="bold" fill="#f4f9ff">Yuuka</text>
+  <text x="107" y="89" font-size="14" fill="#d3e3fa">自定义浏览器主页，用脚本改造常逛的网站</text>
+</g>
+</svg>
