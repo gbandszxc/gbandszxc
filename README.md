@@ -18,7 +18,7 @@
 <picture><source media="(max-width: 760px)" srcset="./assets/rooftop/map-small.svg"><img width="100%" src="./assets/rooftop/map.svg" alt="项目方向 · 桌面端、移动端、TV、网页脚本、后端"></picture>
 
 <!-- totals:start -->
-<p align="center"><b>13</b> 公开项目 · <b>24</b> 收到的 Stars · <b>5</b> 获星项目</p>
+<p align="center"><b>14</b> 公开项目 · <b>24</b> 收到的 Stars · <b>5</b> 获星项目</p>
 <!-- totals:end -->
 
 ### 精选作品
